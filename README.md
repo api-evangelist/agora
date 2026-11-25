@@ -106,11 +106,20 @@ Postman and Open Collection request collections.
 - [Endpoints Accounts Routes API](https://apis.io/collections/agora/open-agora-routes-api/)
 - [Endpoints Accounts Transactions API](https://apis.io/collections/agora/open-agora-transactions-api/)
 
-#### Overlays (1)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Agora Accounts Api Certification Overlay](https://apis.io/overlays/agora/agora-accounts-api-certification-overlay/)
 - [Agora Endpoints Overlay](https://apis.io/overlays/agora/agora-endpoints-overlay/)
+- [Agora Routes Api Certification Overlay](https://apis.io/overlays/agora/agora-routes-api-certification-overlay/)
+- [Agora Transactions Api Certification Overlay](https://apis.io/overlays/agora/agora-transactions-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agora API Rules](https://apis.io/rules/agora/agora-rules/)
 
 #### Security (2)
 
@@ -136,18 +145,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 49.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 18.4 |
+| Contract quality | 54.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 34.2 |
+| Access clarity | 40.4 |
 
-**Agent readiness 34.0** — agent-ready
+**Agent readiness 33.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,8 +181,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agora/](https://apis.io/providers/agora/).
 
